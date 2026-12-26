@@ -113,11 +113,11 @@
             <div class="flex items-center justify-between h-20">
                 <a href="#home" class="flex items-center gap-3 group min-w-0">
                     <div class="relative w-12 h-12 rounded-full p-0.5 bg-gradient-to-tr from-royal-900 via-royal-700 to-gold-400 shadow-md flex-shrink-0">
-                        <img src="1798264939488.jpg"
+                        <img src="IMG_20261226_090037.jpg"
                              alt="Logo"
                              data-i18n-alt="logoAlt"
                              class="w-full h-full object-cover rounded-full bg-royal-900"
-                             onerror="this.onerror=null; this.src='https://placehold.co/200x200/4B2268/D4AF37?text=ዐምደ+ሃይማኖት';">
+                             onerror="this.onerror=null; this.src='https://placehold.co/200x200/4B2268/D4AF37?text=ቅዱስ+ሚካኤል';">
                     </div>
                     <div class="flex flex-col min-w-0">
                         <span data-i18n="brandTitle" class="text-royal-800 font-extrabold text-sm sm:text-lg leading-tight group-hover:text-royal-700 transition-colors truncate">
@@ -129,7 +129,6 @@
                     </div>
                 </a>
 
-                <!-- Desktop Navigation & Language Switcher -->
                 <div class="hidden md:flex items-center gap-1 lg:gap-2">
                     <nav class="flex items-center gap-1">
                         <a href="#home" data-i18n="navHome" class="px-3 py-2 rounded-lg text-sm font-semibold text-royal-900 hover:text-royal-700 hover:bg-royal-50 transition-all">መነሻ</a>
@@ -149,7 +148,6 @@
                     </a>
                 </div>
 
-                <!-- Mobile Menu Toggle Button -->
                 <button id="mobile-menu-btn" aria-label="ሜኑ ክፈት" class="md:hidden p-2.5 rounded-xl text-royal-800 hover:bg-royal-50 transition-colors">
                     <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
@@ -158,7 +156,6 @@
             </div>
         </div>
 
-        <!-- Mobile Dropdown Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-royal-100 px-4 pt-3 pb-6 space-y-1.5 shadow-xl">
             <div class="flex items-center justify-center gap-2 pb-3 mb-2 border-b border-royal-100">
                 <button type="button" data-lang-btn="am" onclick="setLanguage('am')" class="lang-btn flex-1 py-2 rounded-xl text-xs font-extrabold text-royal-900 bg-royal-50 border border-royal-200 transition-all">አማርኛ</button>
@@ -223,15 +220,16 @@
                     </div>
                 </div>
 
+                <!-- HERO: St. Michael Image -->
                 <div class="lg:col-span-5 flex justify-center">
-                    <div class="relative group">
+                    <div class="relative group cursor-pointer" onclick="openLightbox('IMG_20261226_090037.jpg', 'logoAlt')">
                         <div class="absolute -inset-4 rounded-full bg-gold-400/25 blur-2xl opacity-80 group-hover:opacity-100 transition-opacity duration-500"></div>
                         <div class="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full p-2.5 bg-gradient-to-tr from-gold-500 via-white to-gold-300 shadow-2xl">
-                            <img src="1798264939488.jpg"
-                                 alt="Logo"
+                            <img src="IMG_20261226_090037.jpg"
+                                 alt="St. Michael Icon"
                                  data-i18n-alt="logoAlt"
                                  class="w-full h-full object-cover rounded-full bg-royal-900 border-4 border-royal-800"
-                                 onerror="this.onerror=null; this.src='https://placehold.co/600x600/4B2268/D4AF37?text=ዐምደ+ሃይማኖት+አርማ';">
+                                 onerror="this.onerror=null; this.src='https://placehold.co/600x600/4B2268/D4AF37?text=ቅዱስ+ሚካኤል';">
                         </div>
                         <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 px-5 py-2 rounded-full bg-white border-2 border-royal-800 shadow-xl whitespace-nowrap">
                             <span data-i18n="heroBadgeBottom" class="text-royal-800 text-xs sm:text-sm font-extrabold tracking-wide">✦ ቅዱስ ሚካኤል ረድኤትህ አይለየን ✦</span>
@@ -401,11 +399,12 @@
                         <li class="flex items-center justify-between py-3 border-b border-royal-50"><span data-i18n="sweet1" class="flex items-center gap-3 text-lg font-semibold text-royal-950"><span class="w-2 h-2 rounded-full bg-gold-500"></span>ሙሽበክ</span><span data-i18n="badgeFresh" class="px-2.5 py-0.5 rounded-full bg-gold-100 text-royal-900 text-xs font-bold">ትኩስ</span></li>
                         <li class="flex items-center justify-between py-3"><span data-i18n="sweet2" class="flex items-center gap-3 text-lg font-semibold text-royal-950"><span class="w-2 h-2 rounded-full bg-gold-500"></span>ሀላዋ</span><span data-i18n="badgeFresh" class="px-2.5 py-0.5 rounded-full bg-gold-100 text-royal-900 text-xs font-bold">ትኩስ</span></li>
                     </ul>
-                    <div class="mt-8 rounded-2xl overflow-hidden border border-royal-100 cursor-pointer group shadow-sm" onclick="openLightbox('IMG_20261226_062659_395.jpg', 'menuPosterCaption')">
-                        <img src="IMG_20261226_062659_395.jpg"
-                             alt="Menu Poster"
-                             class="w-full h-36 object-cover group-hover:scale-105 transition-transform"
-                             onerror="this.onerror=null; this.src='https://placehold.co/400x200/4B2268/D4AF37?text=የምግብ+ዝርዝር';">
+                    <!-- FOOD IMAGE ONLY -->
+                    <div class="mt-8 rounded-2xl overflow-hidden border border-royal-100 cursor-pointer group shadow-sm" onclick="openLightbox('1798264939488.jpg', 'menuPosterCaption')">
+                        <img src="1798264939488.jpg"
+                             alt="Food Image"
+                             class="w-full h-48 object-cover group-hover:scale-105 transition-transform"
+                             onerror="this.onerror=null; this.src='https://placehold.co/400x300/4B2268/D4AF37?text=የምግብ+ምስል';">
                     </div>
                 </div>
 
@@ -506,6 +505,10 @@
             </div>
 
             <div id="gallery-track" class="flex gap-5 overflow-x-auto snap-x snap-mandatory no-scrollbar pb-4">
+                <div onclick="openLightbox('IMG_20261226_090037.jpg', 'logoAlt')" class="snap-start flex-shrink-0 w-72 sm:w-80 md:w-96 rounded-3xl overflow-hidden shadow-royal-card border border-royal-100 bg-white cursor-pointer group">
+                    <img src="IMG_20261226_090037.jpg" alt="St. Michael" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400/35144D/D4AF37?text=ቅዱስ+ሚካኤል';">
+                    <div class="p-4 bg-white border-t border-royal-50"><p data-i18n="logoAlt" class="font-bold text-royal-900">የቅዱስ ሚካኤል ምስል</p></div>
+                </div>
                 <div onclick="openLightbox('IMG_20261226_062659_395.jpg', 'poster1')" class="snap-start flex-shrink-0 w-72 sm:w-80 md:w-96 rounded-3xl overflow-hidden shadow-royal-card border border-royal-100 bg-white cursor-pointer group">
                     <img src="IMG_20261226_062659_395.jpg" alt="3D Design" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400/4B2268/D4AF37?text=አዳራሽ+3D';">
                     <div class="p-4 bg-white border-t border-royal-50"><p data-i18n="poster1" class="font-bold text-royal-900">የአዳራሹ 3D ዲዛይን</p></div>
@@ -518,9 +521,9 @@
                     <img src="Screenshot_2026-12-26-06-26-50-01_948cd9899890cbd5c2798760b2b95377.jpg" alt="Details" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400/6B3FA0/FFFFFF?text=የግንባታ+ዝርዝር';">
                     <div class="p-4 bg-white border-t border-royal-50"><p data-i18n="poster3" class="font-bold text-royal-900">የግንባታው ሂደትና ዝርዝር</p></div>
                 </div>
-                <div onclick="openLightbox('1798264939488.jpg', 'logoAlt')" class="snap-start flex-shrink-0 w-72 sm:w-80 md:w-96 rounded-3xl overflow-hidden shadow-royal-card border border-royal-100 bg-white cursor-pointer group">
-                    <img src="1798264939488.jpg" alt="Logo" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400/35144D/D4AF37?text=ዋና+አርማ';">
-                    <div class="p-4 bg-white border-t border-royal-50"><p data-i18n="logoAlt" class="font-bold text-royal-900">የሰንበት ትምህርት ቤቱ አርማ</p></div>
+                <div onclick="openLightbox('1798264939488.jpg', 'menuPosterCaption')" class="snap-start flex-shrink-0 w-72 sm:w-80 md:w-96 rounded-3xl overflow-hidden shadow-royal-card border border-royal-100 bg-white cursor-pointer group">
+                    <img src="1798264939488.jpg" alt="Food" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400/4B2268/D4AF37?text=የምግብ+ምስል';">
+                    <div class="p-4 bg-white border-t border-royal-50"><p data-i18n="menuPosterCaption" class="font-bold text-royal-900">የምግብ ዝርዝር ምስል</p></div>
                 </div>
             </div>
         </div>
@@ -532,7 +535,7 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
                 <div class="space-y-4">
                     <div class="flex items-center gap-3">
-                        <img src="1798264939488.jpg" alt="Logo" class="w-12 h-12 rounded-full border-2 border-gold-400 object-cover bg-royal-800" onerror="this.onerror=null; this.src='https://placehold.co/100x100/4B2268/D4AF37?text=ዐ';">
+                        <img src="IMG_20261226_090037.jpg" alt="Logo" class="w-12 h-12 rounded-full border-2 border-gold-400 object-cover bg-royal-800" onerror="this.onerror=null; this.src='https://placehold.co/100x100/4B2268/D4AF37?text=ዐ';">
                         <div>
                             <h3 data-i18n="brandTitle" class="text-white font-bold text-lg">ዐምደ ሃይማኖት ሰንበት ት/ቤት</h3>
                             <p data-i18n="footerCathedral" class="text-xs text-gold-300">ርእሰ አድባራት ደብረ ምህረት ቅዱስ ሚካኤል ካቴድራል</p>
@@ -593,7 +596,7 @@
                 pageTitle: 'ርእሰ አድባራት ወገዳማት ደብረ ምህረት ቅዱስ ሚካኤል ካቴድራል | ዐምደ ሃይማኖት ሰንበት ት/ቤት',
                 brandTitle: 'ዐምደ ሃይማኖት ሰንበት ት/ቤት',
                 brandSub: 'ደብረ ምህረት ቅዱስ ሚካኤል ካቴድራል • ድሬዳዋ',
-                logoAlt: 'የዐምደ ሃይማኖት ሰንበት ትምህርት ቤት አርማ',
+                logoAlt: 'የቅዱስ ሚካኤል ምስል',
                 navHome: 'መነሻ',
                 navDev: 'የአዳራሽ ልማት',
                 navMenu: 'የምግብ ዝርዝር',
@@ -639,7 +642,7 @@
                 menuTitle: 'የምግብ እና መጠጥ ዝርዝር',
                 menuQuote: '"እኛም ተዘጋጅተን እየጠበቅናችሁ ነው!"',
                 menuDesc: 'ገቢው በሙሉ ለሰንበት ትምህርት ቤቱ አዳራሽ ማሰሪያ ልማት የሚውል ንጹህና በበረከት የተዘጋጀ መስተንግዶ።',
-                menuPosterCaption: 'የዐምደ ሃይማኖት ሰንበት ትምህርት ቤት የምግብ ዝርዝር ፖስተር',
+                menuPosterCaption: 'የምግብ ዝርዝር ምስል',
                 foodsHeading: 'ምግቦች',
                 food1: 'ድንች ሰላጣ',
                 food2: 'ድንች ጥብስ',
@@ -680,7 +683,7 @@
                 pageTitle: 'Kaathedralii Dabra Mihrat Qulqulluu Mikaa\'eel | Mana Barumsaa Dilbataa Amde Haymaanot',
                 brandTitle: 'Mana Barumsaa Dilbataa Amde Haymaanot',
                 brandSub: 'Kaathedralii Dabra Mihrat Qulqulluu Mikaa\'eel • Dirre Dhawaa',
-                logoAlt: 'Mallattoo Mana Barumsaa Dilbataa Amde Haymaanot',
+                logoAlt: 'Suuraa Qulqulluu Mikaa\'eel',
                 navHome: 'Mana',
                 navDev: 'Misooma Galmaa',
                 navMenu: 'Tarree Nyaataa',
@@ -726,7 +729,7 @@
                 menuTitle: 'Tarree Nyaataafi Dhugaatii',
                 menuQuote: '"Nuyis qophoofnee isin eeggachaa jirra!"',
                 menuDesc: 'Galiin isaa guutummaan misooma galma mana barumsaa dilbataaf oolu, qulqulluufi eebbaan qophaa\'e.',
-                menuPosterCaption: 'Poostarii Tarree Nyaataa Amde Haymaanot',
+                menuPosterCaption: 'Suuraa Tarree Nyaataa',
                 foodsHeading: 'Nyaatawwan',
                 food1: 'Salaaxaa Dinnichaa',
                 food2: 'Dinnicha Waadame',
@@ -767,7 +770,7 @@
                 pageTitle: 'Debre Mihret St. Michael Cathedral | Amde Haymanot Sunday School',
                 brandTitle: 'Amde Haymanot Sunday School',
                 brandSub: 'Debre Mihret St. Michael Cathedral • Dire Dawa',
-                logoAlt: 'Amde Haymanot Sunday School Emblem',
+                logoAlt: 'St. Michael Image',
                 navHome: 'Home',
                 navDev: 'Hall Development',
                 navMenu: 'Food Menu',
@@ -813,7 +816,7 @@
                 menuTitle: 'Food & Drinks Menu',
                 menuQuote: '"We are prepared and waiting for you!"',
                 menuDesc: 'Clean, blessed hospitality whose proceeds go entirely toward the Sunday School hall construction.',
-                menuPosterCaption: 'Amde Haymanot Sunday School Food Menu Poster',
+                menuPosterCaption: 'Food Menu Image',
                 foodsHeading: 'Foods',
                 food1: 'Potato Salad',
                 food2: 'Fried Potatoes',
